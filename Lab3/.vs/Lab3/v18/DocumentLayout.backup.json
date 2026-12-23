@@ -1,0 +1,218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab3\\observer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|solutionrelative:observer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab3\\memento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|solutionrelative:memento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab3\\mediator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|solutionrelative:mediator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab3\\iterator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|solutionrelative:iterator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab3\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|solutionrelative:command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab3\\chain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|solutionrelative:chain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab3\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|solutionrelative:building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab3\\visitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|solutionrelative:visitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab3\\templatemethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|solutionrelative:templatemethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab3\\strategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|solutionrelative:strategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab3\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB256241-B583-4E99-8457-64D3015A28A2}|Lab3.csproj|solutionrelative:state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Observer.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\Observer.cs",
+              "RelativeDocumentMoniker": "Observer.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\Observer.cs",
+              "RelativeToolTip": "Observer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:29:59.204Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Memento.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\Memento.cs",
+              "RelativeDocumentMoniker": "Memento.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\Memento.cs",
+              "RelativeToolTip": "Memento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:29:59.149Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Mediator.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\Mediator.cs",
+              "RelativeDocumentMoniker": "Mediator.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\Mediator.cs",
+              "RelativeToolTip": "Mediator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:29:59.095Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Iterator.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\Iterator.cs",
+              "RelativeDocumentMoniker": "Iterator.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\Iterator.cs",
+              "RelativeToolTip": "Iterator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:29:59.033Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Command.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\Command.cs",
+              "RelativeDocumentMoniker": "Command.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\Command.cs",
+              "RelativeToolTip": "Command.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:29:58.971Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Chain.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\Chain.cs",
+              "RelativeDocumentMoniker": "Chain.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\Chain.cs",
+              "RelativeToolTip": "Chain.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:29:58.91Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Building.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\Building.cs",
+              "RelativeDocumentMoniker": "Building.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\Building.cs",
+              "RelativeToolTip": "Building.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:29:58.859Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Visitor.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\Visitor.cs",
+              "RelativeDocumentMoniker": "Visitor.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\Visitor.cs",
+              "RelativeToolTip": "Visitor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:29:58.806Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TemplateMethod.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\TemplateMethod.cs",
+              "RelativeDocumentMoniker": "TemplateMethod.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\TemplateMethod.cs",
+              "RelativeToolTip": "TemplateMethod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:29:58.748Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Strategy.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\Strategy.cs",
+              "RelativeDocumentMoniker": "Strategy.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\Strategy.cs",
+              "RelativeToolTip": "Strategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:29:58.673Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "State.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\State.cs",
+              "RelativeDocumentMoniker": "State.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab3\\State.cs",
+              "RelativeToolTip": "State.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:29:57.514Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

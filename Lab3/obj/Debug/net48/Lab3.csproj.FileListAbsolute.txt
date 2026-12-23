@@ -1,0 +1,10 @@
+C:\Users\bonda\Desktop\Zharkov Labs\Lab3\bin\Debug\net48\Lab3.exe.config
+C:\Users\bonda\Desktop\Zharkov Labs\Lab3\bin\Debug\net48\Lab3.exe
+C:\Users\bonda\Desktop\Zharkov Labs\Lab3\bin\Debug\net48\Lab3.pdb
+C:\Users\bonda\Desktop\Zharkov Labs\Lab3\obj\Debug\net48\Lab3.csproj.AssemblyReference.cache
+C:\Users\bonda\Desktop\Zharkov Labs\Lab3\obj\Debug\net48\Lab3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bonda\Desktop\Zharkov Labs\Lab3\obj\Debug\net48\Lab3.AssemblyInfoInputs.cache
+C:\Users\bonda\Desktop\Zharkov Labs\Lab3\obj\Debug\net48\Lab3.AssemblyInfo.cs
+C:\Users\bonda\Desktop\Zharkov Labs\Lab3\obj\Debug\net48\Lab3.csproj.CoreCompileInputs.cache
+C:\Users\bonda\Desktop\Zharkov Labs\Lab3\obj\Debug\net48\Lab3.exe
+C:\Users\bonda\Desktop\Zharkov Labs\Lab3\obj\Debug\net48\Lab3.pdb

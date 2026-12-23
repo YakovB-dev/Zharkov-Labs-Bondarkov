@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{65DDAD8E-39B1-4DA8-BC6A-D0D9B7FB851A}|Lab2.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65DDAD8E-39B1-4DA8-BC6A-D0D9B7FB851A}|Lab2.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65DDAD8E-39B1-4DA8-BC6A-D0D9B7FB851A}|Lab2.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab2\\bridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65DDAD8E-39B1-4DA8-BC6A-D0D9B7FB851A}|Lab2.csproj|solutionrelative:bridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65DDAD8E-39B1-4DA8-BC6A-D0D9B7FB851A}|Lab2.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab2\\composite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65DDAD8E-39B1-4DA8-BC6A-D0D9B7FB851A}|Lab2.csproj|solutionrelative:composite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65DDAD8E-39B1-4DA8-BC6A-D0D9B7FB851A}|Lab2.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab2\\decorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65DDAD8E-39B1-4DA8-BC6A-D0D9B7FB851A}|Lab2.csproj|solutionrelative:decorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65DDAD8E-39B1-4DA8-BC6A-D0D9B7FB851A}|Lab2.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab2\\flyweight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65DDAD8E-39B1-4DA8-BC6A-D0D9B7FB851A}|Lab2.csproj|solutionrelative:flyweight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65DDAD8E-39B1-4DA8-BC6A-D0D9B7FB851A}|Lab2.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab2\\facade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65DDAD8E-39B1-4DA8-BC6A-D0D9B7FB851A}|Lab2.csproj|solutionrelative:facade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65DDAD8E-39B1-4DA8-BC6A-D0D9B7FB851A}|Lab2.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab2\\proxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65DDAD8E-39B1-4DA8-BC6A-D0D9B7FB851A}|Lab2.csproj|solutionrelative:proxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65DDAD8E-39B1-4DA8-BC6A-D0D9B7FB851A}|Lab2.csproj|c:\\users\\bonda\\desktop\\zharkov labs\\lab2\\adapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65DDAD8E-39B1-4DA8-BC6A-D0D9B7FB851A}|Lab2.csproj|solutionrelative:adapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Proxy.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab2\\Proxy.cs",
+              "RelativeDocumentMoniker": "Proxy.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab2\\Proxy.cs",
+              "RelativeToolTip": "Proxy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:27:22.681Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab2\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab2\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:27:21.031Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Flyweight.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab2\\Flyweight.cs",
+              "RelativeDocumentMoniker": "Flyweight.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab2\\Flyweight.cs",
+              "RelativeToolTip": "Flyweight.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:27:20.975Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Facade.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab2\\Facade.cs",
+              "RelativeDocumentMoniker": "Facade.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab2\\Facade.cs",
+              "RelativeToolTip": "Facade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:27:20.921Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Decorator.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab2\\Decorator.cs",
+              "RelativeDocumentMoniker": "Decorator.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab2\\Decorator.cs",
+              "RelativeToolTip": "Decorator.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvwoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:27:20.864Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Composite.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab2\\Composite.cs",
+              "RelativeDocumentMoniker": "Composite.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab2\\Composite.cs",
+              "RelativeToolTip": "Composite.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:27:20.801Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bridge.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab2\\Bridge.cs",
+              "RelativeDocumentMoniker": "Bridge.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab2\\Bridge.cs",
+              "RelativeToolTip": "Bridge.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:27:20.733Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Adapter.cs",
+              "DocumentMoniker": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab2\\Adapter.cs",
+              "RelativeDocumentMoniker": "Adapter.cs",
+              "ToolTip": "C:\\Users\\bonda\\Desktop\\Zharkov Labs\\Lab2\\Adapter.cs",
+              "RelativeToolTip": "Adapter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:27:19.615Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
